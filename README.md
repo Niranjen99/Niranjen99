@@ -55,6 +55,17 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/Niranjen99/WallFlow">WallFlow</a></h3>
+      A lightweight live video wallpaper for Windows: seamless loops and folder rotation with a two-player engine, pauses when a game covers the screen, light/dark settings window.
+      <p>
+        <img src="https://img.shields.io/badge/4K_playback-0.4%25_CPU-4ade80?style=flat-square" alt="4K playback at 0.4% CPU">
+        <img src="https://img.shields.io/badge/loop_gap-0.2_ms_(vs_43_ms_seek)-22d3ee?style=flat-square" alt="Loop gap 0.2 ms versus 43 ms with a seek">
+        <a href="https://github.com/Niranjen99/WallFlow/actions/workflows/ci.yml"><img src="https://github.com/Niranjen99/WallFlow/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+        <a href="https://github.com/Niranjen99/WallFlow/releases/latest"><img src="https://img.shields.io/github/v/release/Niranjen99/WallFlow?style=flat-square" alt="Latest release"></a>
+      </p>
+      <code>C++20</code> <code>Win32</code> <code>libmpv</code> <code>GoogleTest</code>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/Niranjen99/ArenaServer">ArenaServer</a> <sub>(in progress)</sub></h3>
       A real-time multiplayer game server in C++20 for Linux. Browsers connect over WebSockets to play a top-down arena game.
       <p>
@@ -62,7 +73,9 @@
       </p>
       <code>C++20</code> <code>epoll</code> <code>CMake</code> <code>GoogleTest</code>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3>Open source: <a href="https://github.com/Shyam-Sangeeth/CastDesk">CastDesk</a></h3>
       2 merged pull requests (about 850 lines) in a Windows app that receives YouTube casts from phones: 720p to 4K playback, playback while minimized, lock-screen artwork.
     </td>
