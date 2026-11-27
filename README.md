@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.gif" width="100%" alt="Animated dashboard: an MCP server answering train questions, an AI health agent with memory and a safety policy, and a multiplayer arena game server, with tech icons below">
+  <img src="assets/banner.gif" width="100%" alt="Animated dashboard: an MCP server answering train questions, an AI health agent with memory and a safety policy, a multiplayer arena game server, and a live video wallpaper that loops and pauses when a game covers the screen, with tech icons below">
 </p>
 
 <h1 align="center">Hi, I'm Niranjen 👋</h1>
